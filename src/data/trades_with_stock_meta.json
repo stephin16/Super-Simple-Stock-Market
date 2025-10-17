@@ -1,0 +1,275 @@
+[
+    {
+        "timestamp": "2025-10-16T18:30:00Z",
+        "stock": {
+            "symbol": "TEA",
+            "type": "COMMON",
+            "last_dividend": 0,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 120,
+        "indicator": "BUY",
+        "price": 110.5
+    },
+    {
+        "timestamp": "2025-10-17T02:27:56Z",
+        "stock": {
+            "symbol": "TEA",
+            "type": "COMMON",
+            "last_dividend": 0,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 492,
+        "indicator": "SELL",
+        "price": 51.19
+    },
+    {
+        "timestamp": "2025-10-17T02:28:33Z",
+        "stock": {
+            "symbol": "TEA",
+            "type": "COMMON",
+            "last_dividend": 0,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 298,
+        "indicator": "SELL",
+        "price": 117.74
+    },
+    {
+        "timestamp": "2025-10-17T02:28:38Z",
+        "stock": {
+            "symbol": "TEA",
+            "type": "COMMON",
+            "last_dividend": 0,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 20,
+        "indicator": "SELL",
+        "price": 69.52
+    },
+    {
+        "timestamp": "2025-10-17T02:28:43Z",
+        "stock": {
+            "symbol": "TEA",
+            "type": "COMMON",
+            "last_dividend": 0,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 396,
+        "indicator": "BUY",
+        "price": 77.89
+    },
+    {
+        "timestamp": "2025-10-17T02:29:00Z",
+        "stock": {
+            "symbol": "POP",
+            "type": "COMMON",
+            "last_dividend": 8,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 266,
+        "indicator": "SELL",
+        "price": 124.11
+    },
+    {
+        "timestamp": "2025-10-17T02:29:05Z",
+        "stock": {
+            "symbol": "POP",
+            "type": "COMMON",
+            "last_dividend": 8,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 171,
+        "indicator": "SELL",
+        "price": 72.42
+    },
+    {
+        "timestamp": "2025-10-17T02:29:10Z",
+        "stock": {
+            "symbol": "POP",
+            "type": "COMMON",
+            "last_dividend": 8,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 144,
+        "indicator": "SELL",
+        "price": 148.72
+    },
+    {
+        "timestamp": "2025-10-17T02:29:15Z",
+        "stock": {
+            "symbol": "POP",
+            "type": "COMMON",
+            "last_dividend": 8,
+            "fixed_dividend": null,
+            "par_value": 100
+        },
+        "quantity": 420,
+        "indicator": "BUY",
+        "price": 118.59
+    },
+    {
+        "timestamp": "2025-10-17T02:29:20Z",
+        "stock": {
+            "symbol": "ALE",
+            "type": "COMMON",
+            "last_dividend": 23,
+            "fixed_dividend": null,
+            "par_value": 60
+        },
+        "quantity": 37,
+        "indicator": "BUY",
+        "price": 131.45
+    },
+    {
+        "timestamp": "2025-10-17T02:29:25Z",
+        "stock": {
+            "symbol": "ALE",
+            "type": "COMMON",
+            "last_dividend": 23,
+            "fixed_dividend": null,
+            "par_value": 60
+        },
+        "quantity": 353,
+        "indicator": "SELL",
+        "price": 65.97
+    },
+    {
+        "timestamp": "2025-10-17T02:29:30Z",
+        "stock": {
+            "symbol": "ALE",
+            "type": "COMMON",
+            "last_dividend": 23,
+            "fixed_dividend": null,
+            "par_value": 60
+        },
+        "quantity": 206,
+        "indicator": "BUY",
+        "price": 119.5
+    },
+    {
+        "timestamp": "2025-10-17T02:29:35Z",
+        "stock": {
+            "symbol": "ALE",
+            "type": "COMMON",
+            "last_dividend": 23,
+            "fixed_dividend": null,
+            "par_value": 60
+        },
+        "quantity": 32,
+        "indicator": "BUY",
+        "price": 139.8
+    },
+    {
+        "timestamp": "2025-10-17T02:29:40Z",
+        "stock": {
+            "symbol": "GIN",
+            "type": "PREFERRED",
+            "last_dividend": 8,
+            "fixed_dividend": 0.02,
+            "par_value": 100
+        },
+        "quantity": 312,
+        "indicator": "BUY",
+        "price": 69.58
+    },
+    {
+        "timestamp": "2025-10-17T02:29:45Z",
+        "stock": {
+            "symbol": "GIN",
+            "type": "PREFERRED",
+            "last_dividend": 8,
+            "fixed_dividend": 0.02,
+            "par_value": 100
+        },
+        "quantity": 344,
+        "indicator": "SELL",
+        "price": 130.36
+    },
+    {
+        "timestamp": "2025-10-17T02:29:50Z",
+        "stock": {
+            "symbol": "GIN",
+            "type": "PREFERRED",
+            "last_dividend": 8,
+            "fixed_dividend": 0.02,
+            "par_value": 100
+        },
+        "quantity": 148,
+        "indicator": "BUY",
+        "price": 138.96
+    },
+    {
+        "timestamp": "2025-10-17T02:29:55Z",
+        "stock": {
+            "symbol": "GIN",
+            "type": "PREFERRED",
+            "last_dividend": 8,
+            "fixed_dividend": 0.02,
+            "par_value": 100
+        },
+        "quantity": 319,
+        "indicator": "SELL",
+        "price": 60.21
+    },
+    {
+        "timestamp": "2025-10-17T02:30:00Z",
+        "stock": {
+            "symbol": "JOE",
+            "type": "COMMON",
+            "last_dividend": 13,
+            "fixed_dividend": null,
+            "par_value": 250
+        },
+        "quantity": 301,
+        "indicator": "SELL",
+        "price": 146.99
+    },
+    {
+        "timestamp": "2025-10-17T02:30:05Z",
+        "stock": {
+            "symbol": "JOE",
+            "type": "COMMON",
+            "last_dividend": 13,
+            "fixed_dividend": null,
+            "par_value": 250
+        },
+        "quantity": 429,
+        "indicator": "SELL",
+        "price": 63.18
+    },
+    {
+        "timestamp": "2025-10-17T02:30:10Z",
+        "stock": {
+            "symbol": "JOE",
+            "type": "COMMON",
+            "last_dividend": 13,
+            "fixed_dividend": null,
+            "par_value": 250
+        },
+        "quantity": 34,
+        "indicator": "BUY",
+        "price": 131.14
+    },
+    {
+        "timestamp": "2025-10-17T02:30:16Z",
+        "stock": {
+            "symbol": "JOE",
+            "type": "COMMON",
+            "last_dividend": 13,
+            "fixed_dividend": null,
+            "par_value": 250
+        },
+        "quantity": 384,
+        "indicator": "SELL",
+        "price": 98.26
+    }
+]
